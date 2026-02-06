@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Interactive Product Showcase</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="card">
+            <div class="circle"></div>
+            <img src="https://www.pngmart.com/files/1/Nike-Shoes-PNG-Image.png" alt="Product" class="product-img">
+            
+            <div class="info">
+                <h1 class="title">NIKE AIR MAX</h1>
+                <p>Experience the next generation of web design with this 3D interface.</p>
+                
+                <div class="sizes">
+                    <button class="size-btn">40</button>
+                    <button class="size-btn">42</button>
+                    <button class="size-btn active">44</button>
+                    <button class="size-btn">46</button>
+                </div>
+                
+                <div class="purchase">
+                    <button id="purchaseBtn">Purchase Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="purchaseModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Order Inquiry</h2>
+            <p>Please provide your details below.</p>
+            <form id="contactForm">
+                <div class="input-group">
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="joy@example.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="phone" placeholder="(+233) 0000000000" required>
+                </div>
+                <button type="submit" class="submit-btn">Submit Order</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
